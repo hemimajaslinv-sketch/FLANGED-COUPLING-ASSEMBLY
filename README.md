@@ -85,7 +85,9 @@ Part D: Analysis
 Compare the design torque with the measured failure torque.
 Identify which component failed in the test (for example, the key sheared or crushed, or a bolt yielded) and compare it with the governing mode.
 Discuss the reasons for any difference, such as friction at the flange faces, which the calculation does not include.
-## 5. Ouput
+## 5. Output
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/be57d445-51a0-4e09-a769-e2a9bc8c4b6e" />
+
 ## 6. Conclusion
 
 The flanged coupling can safely transmit a torque of about 475 N-m, which corresponds to about 71.6 kW at 1440 rpm. Key crushing governs the design. The shaft, hub, and bolts all have adequate margin.
